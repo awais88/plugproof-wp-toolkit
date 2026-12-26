@@ -1,0 +1,22 @@
+{
+  "name": "plugproof-wp-toolkit",
+  "displayName": "PlugProof WP Toolkit",
+  "version": "1.0.0",
+  "description": "Three skills for WordPress site owners: check a whole site's security, find which theme or plugins a site uses, and pick the right theme or plugin for a need.",
+  "author": {
+    "name": "Awais"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wordpress",
+    "security",
+    "theme",
+    "plugin",
+    "site-audit"
+  ],
+  "homepage": "https://github.com/awais88/plugproof-wp-toolkit",
+  "repository": "https://github.com/awais88/plugproof-wp-toolkit",
+  "documentationUrl": "https://github.com/awais88/plugproof-wp-toolkit#readme",
+  "supportUrl": "https://github.com/awais88/plugproof-wp-toolkit/issues",
+  "privacyPolicyUrl": "https://github.com/awais88/plugproof-wp-toolkit/blob/main/PRIVACY.md"
+}
